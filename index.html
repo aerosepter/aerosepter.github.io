@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroSepter Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .menu-button {
+            display: none;
+        }
+
+        @media (max-width: 800px) {
+            .hideOnMobile {
+                display: none;
+            }
+            .menu-button {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <form action="https://formspree.io/f/mwlbkerd" method="POST">
+        <div class="banner">
+            <div class="navbar">
+                <img src="images/AeroSepterLogoWhite.png" class="logo">
+            </div>
+            <div class="content">
+                <h1>Message Me Here!</h1>
+            </div>
+            <div class="content2">
+                <input type="text" name="first" placeholder="First Name" autocomplete="off" required>
+                <input type="text" name="last" placeholder="Last Name" autocomplete="off" required>
+                <input type="email" name="email" placeholder="Email Address" autocomplete="off" required>
+                <textarea rows="6" cols="60" name="message" placeholder="Enter Text" autocomplete="off" required></textarea>
+                <button type="submit">Send Message</button>
+            </div>
+        </div>
+    </form>
+</body>
+</html>
