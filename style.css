@@ -1,7 +1,7 @@
 *{
     margin: 0;
     padding: 0;
-    font-family: Helvetica, Arial, sans-serif;
+    font-family: Arial;
 }
 body{
     min-height: 100vh; 
@@ -125,10 +125,9 @@ input{
     margin-left: 12%;
     font-size: 20px;
     padding: 16px 16px;
-    border-radius: 10px;
+    border-radius: 1.5px;
     border-color: black;
     margin-bottom: 20px;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 textarea{
@@ -137,23 +136,23 @@ textarea{
     margin-left: 12%;
     font-size: 20px;
     padding: 16px 16px;
-    border-radius: 10px;
+    border-radius: 1.5px;
     border-color: black;
     margin-bottom: 25px;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 input:focus-within{
     outline: none;
-    border-color: #5bd183;
-    border-width: 3px;
+    border-color: #62CBC7;
+    border-width: 4px;
 }
 textarea:focus-within{
     outline: none;
-    border-color: #5bd183;
-    border-width: 3px;
+    border-color: #62CBC7;
+    border-width: 4px;
+    
 }
 button{
-    background-color: #5bd183;
+    background-color: #62CBC7;
     border-radius: 20px;
     border-color: black;
     font-size: 22px;
